@@ -1,70 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ashwinmahendran-ece"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=ashwinmahendran-ece&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=ashwinmahendran-ece&mode=dark&v=2026-11-11" width="100%" alt="ashwinmahendran-ece's code pet" />
+</picture></a>
 
-<img src="./assets/header.svg" width="100%" alt="Ashwin Mahendran, Java Backend Developer">
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<img src="./assets/typing.svg" alt="Building REST APIs with Spring Boot, handling concurrent bookings, exploring queues and caching">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=ashwinmahendran-ece&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=ashwinmahendran-ece&mode=dark&v=2026-11-11" width="100%" alt="About ashwinmahendran-ece: Frontend or full-stack engineer" />
+</picture>
 
-</div>
+<a href="https://github.com/ashwinmahendran-ece/SeatPulse"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=0&r=SeatPulse&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=0&r=SeatPulse&mode=dark&v=2026-11-11" width="49%" alt="SeatPulse: High-concurrency event ticketing platform engineered with Spring Boot 3, Java 21, React/TypeScript, MySQL, Redis, RabbitMQ, and Razorpay — featuring optimistic seat locking, TTL dead-letter hold expiry, distributed rate limiting, and QR ticket check-in." /></picture></a> <a href="https://github.com/ashwinmahendran-ece/HookRelay"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=1&r=HookRelay&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=1&r=HookRelay&mode=dark&v=2026-11-11" width="49%" alt="HookRelay: Fault-tolerant webhook delivery and retry engine built with Java, Spring Boot, Spring Data JPA, and MySQL—featuring event fan-out, lease-based worker locking, HMAC-SHA256 signing, exponential backoff with jitter, immutable attempt logs, and dead-letter queue (DLQ) replay." /></picture></a>
+<a href="https://github.com/ashwinmahendran-ece/CareerSync"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=2&r=CareerSync&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=2&r=CareerSync&mode=dark&v=2026-11-11" width="49%" alt="CareerSync: Developed a full-stack placement management platform using Java, Spring Boot, React.js, and MySQL. Implemented RESTful APIs, JWT-based authentication, role-based access control, and secure password hashing using BCrypt to streamline student and administrator placement management." /></picture></a> <a href="https://github.com/ashwinmahendran-ece/java-dsa-patterns"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=3&r=java-dsa-patterns&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ashwinmahendran-ece&i=3&r=java-dsa-patterns&mode=dark&v=2026-11-11" width="49%" alt="java-dsa-patterns: My daily Data Structures and Algorithms practice in Java | Solutions organized by problem-solving patterns, with continuous learning and improvement." /></picture></a>
 
-I’m a 2026 Electronics and Communication Engineering graduate, trained in Java full-stack development and focused on the backend. I like the problems that appear when requests collide or services fail: **concurrency, idempotency, retries and async processing**.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=ashwinmahendran-ece&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=ashwinmahendran-ece&mode=dark&v=2026-11-11" width="100%" alt="Languages: Java, TypeScript, CSS, Dockerfile, HTML" />
+</picture>
 
-📍 Bengaluru · Open to backend and software engineering roles
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=ashwinmahendran-ece&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=ashwinmahendran-ece&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## Featured projects
+<a href="https://github.com/ashwinmahendran-ece">GitHub</a>
 
-### 🎟️ [SeatPulse](https://github.com/ashwinmahendran-ece/SeatPulse): event ticketing built to prevent double booking
-
-`Java 21` `Spring Boot 3.5` `MySQL` `Redis` `RabbitMQ` `React + TypeScript` · [Live demo](https://seat-pulse.vercel.app)
-
-- **Contention:** JPA optimistic locking (`@Version`), with conflicting updates returned as `409`
-- **Expiring holds:** unpaid seats are released through RabbitMQ TTL and dead-letter queues
-- **Safety:** idempotent payment verification with Razorpay, and per-user rate limiting on seat holds
-- **Performance and auth:** Redis-cached seat maps and JWT logout through a token blacklist
-
-### 🪝 [HookRelay](https://github.com/ashwinmahendran-ece/HookRelay): webhook delivery engine *(in development)*
-
-`Java 21` `Spring Boot` `Spring Data JPA` `MySQL`
-
-- Fans out each event into a delivery job per subscribed endpoint
-- Signs payloads with HMAC-SHA256
-- Retries transient failures with capped exponential backoff and jitter
-- Designed around worker leases and a dead-letter state
-
-### 🧩 [Java DSA Patterns](https://github.com/ashwinmahendran-ece/java-dsa-patterns)
-
-Java solutions organised by problem-solving pattern, including two pointers and linked lists.
-
-## Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,rabbitmq&theme=dark" alt="Java, Spring, Hibernate, MySQL, Redis, RabbitMQ">
-
-<img src="https://skillicons.dev/icons?i=js,html,css,react,git,github,idea,postman&perline=8&theme=dark" alt="JavaScript, HTML, CSS, React, Git, GitHub, IntelliJ IDEA, Postman">
-
-</div>
-
-| Area | Skills |
-|---|---|
-| **Languages** | Java, SQL, JavaScript |
-| **Backend** | Core and Advanced Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs, JWT, JDBC |
-| **Data and systems** | MySQL, Redis, RabbitMQ, caching, rate limiting, connection pooling, background workers, async processing |
-| **Frontend** | HTML, CSS, JavaScript, React (beginner) |
-| **Tools** | Git, GitHub, IntelliJ IDEA, Postman, MySQL Workbench |
-
-## GitHub activity
-
-<div align="center">
-
-<img src="./assets/generated/stats.svg" width="420" alt="GitHub activity totals">
-<img src="./assets/generated/streak.svg" width="420" alt="Contribution streak">
-<img src="./assets/generated/languages.svg" width="420" alt="Most used programming languages">
-<img src="./assets/generated/activity.svg" width="100%" alt="Weekly contributions over the past year">
-
-</div>
-
-## Let’s connect
-
-Find my work on [GitHub](https://github.com/ashwinmahendran-ece?tab=repositories). For questions about a project, open an issue on its repository.
-
-<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting">
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ashwinmahendran-ece">GitSkins</a></sub>
